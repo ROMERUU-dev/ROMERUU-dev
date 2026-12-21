@@ -68,9 +68,3 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ROMERUU-dev&theme=github-dark-blue&hide_border=true&locale=es" alt="Racha de contribuciones">
 </p>
-
-### Trofeos
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ROMERUU-dev&theme=darkhub&no-frame=true&column=6&margin-w=8" alt="Trofeos de GitHub">
-</p>
